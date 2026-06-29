@@ -51,5 +51,11 @@
   "block.ore-varients.basalt_gold_ore": "Basalt Gold Ore",
   "block.ore-varients.basalt_quartz_ore": "Basalt Quartz Ore",
   "block.ore-varients.blackstone_gold_ore": "Blackstone Gold Ore",
-  "block.ore-varients.blackstone_quartz_ore": "Blackstone Quartz Ore"
+  "block.ore-varients.blackstone_quartz_ore": "Blackstone Quartz Ore",
+  "block.ore-varients.andesite_quartz_ore": "Andesite Quartz Ore",
+  "block.ore-varients.diorite_quartz_ore": "Diorite Quartz Ore",
+  "block.ore-varients.granite_quartz_ore": "Granite Quartz Ore",
+  "block.ore-varients.tuff_quartz_ore": "Tuff Quartz Ore",
+  "block.ore-varients.cinnabar_quartz_ore": "Cinnabar Quartz Ore",
+  "block.ore-varients.sulfur_quartz_ore": "Sulfur Quartz Ore"
 }

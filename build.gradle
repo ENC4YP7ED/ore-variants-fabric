@@ -23,19 +23,22 @@ loom {
     }
 }
 
-repositories {
-    maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
-    mavenCentral()
-}
+// Repositories are declared in settings.gradle (dependencyResolutionManagement) so that
+// loom's injected minecraftMaven repository is honoured.
 
 dependencies {
-    // Fabric-Mapping-Namespace: official  ->  Mojang official mappings
+    // 26.2 is an unobfuscated snapshot (no client_mappings published), so there is
+    // nothing to deobfuscate — compile against the official names directly via an
+    // empty layered mapping (identity). Manifest namespace was "official".
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    mappings loom.officialMojangMappings()
+    mappings "com.linuxgamerr:orevarients-mappings:26.2"
 
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     // fabric.mod.json: depends fabric-api "*"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    // Use fabric-api's individual module jars (extracted from the bundle shipped in the
+    // 26.2 instance) as local files, so loom does not resolve/remap fabric-api's
+    // -sources.jar — that Mercury source-remap step fails on this unobfuscated snapshot.
+    modImplementation fileTree(dir: "libs/fapi-modules", include: "*.jar")
 }
 
 processResources {

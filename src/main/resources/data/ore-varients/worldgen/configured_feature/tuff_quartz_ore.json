@@ -1,0 +1,13 @@
+{
+  "type": "ore-varients:embedded_ore",
+  "config": {
+    "host": {
+      "Name": "minecraft:tuff"
+    },
+    "ore": {
+      "Name": "ore-varients:tuff_quartz_ore"
+    },
+    "radius": 2,
+    "ore_chance": 0.6
+  }
+}

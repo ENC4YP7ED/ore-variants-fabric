@@ -4,6 +4,25 @@ All notable changes to this project are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/), suffixed with the
 target Minecraft version (`-26.2`).
 
+## [1.1.0-26.2] — 2026-06-29
+
+### Added
+- **Ores now generate embedded inside real host-rock formations.** New custom worldgen
+  feature `ore-varients:embedded_ore` carves a pocket of the host rock (andesite, diorite,
+  granite, tuff, cinnabar, sulfur, basalt, blackstone) out of the surrounding base stone and
+  places the ore in its core. Replaces the old `minecraft:ore` approach, which only replaced
+  pre-existing host blocks and therefore scattered single ore blocks through plain stone.
+- **Quartz ore in the overworld** — `andesite/diorite/granite/tuff/cinnabar/sulfur_quartz_ore`
+  (6 new blocks, drop `minecraft:quartz`, wooden-pickaxe tier). Generated textures composite
+  quartz specks onto each host rock.
+- **Config option** `config/ore-varients.json` → `overworldQuartz` (default `true`) toggles
+  overworld-quartz world generation. The blocks always register; only their generation is gated.
+
+### Changed
+- **Vanilla-like depth & rarity per ore.** Each ore now has its own count, height band and
+  vein size (diamond deep & rare, coal shallow & common, gold/redstone deep, etc.) clamped to
+  each host rock's sensible depth, instead of every ore sharing one `-64..112` band.
+
 ## [1.0.1-26.2] — 2026-06-29
 
 ### Fixed

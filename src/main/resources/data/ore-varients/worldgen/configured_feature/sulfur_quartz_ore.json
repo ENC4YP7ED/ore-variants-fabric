@@ -1,0 +1,13 @@
+{
+  "type": "ore-varients:embedded_ore",
+  "config": {
+    "host": {
+      "Name": "minecraft:sulfur"
+    },
+    "ore": {
+      "Name": "ore-varients:sulfur_quartz_ore"
+    },
+    "radius": 2,
+    "ore_chance": 0.6
+  }
+}

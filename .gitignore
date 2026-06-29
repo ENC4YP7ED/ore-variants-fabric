@@ -1,10 +1,16 @@
 # Gradle / Loom
 .gradle/
+.gradle-home/
 build/
 out/
 run/
 remappedSrc/
 .loom-cache/
+
+# Build helpers that are generated/extracted locally (see BUILD.md)
+libs/fapi-modules/
+identity-mappings.jar
+_idmap/
 
 # IDE
 .idea/

@@ -1,37 +1,44 @@
-# Ore Varients (Fabric) — community bug-fix build
+# Ore Varients (Fabric) — community build
 
-A Fabric mod for Minecraft **26.2** that adds **52 "ore-in-host-rock" blocks**: ores
-embedded in andesite, diorite, granite, tuff, cinnabar and sulfur (all 8 overworld ores),
-plus gold & quartz embedded in basalt and blackstone.
+A Fabric mod for Minecraft **26.2** that adds **"ore-in-host-rock" blocks**: ores embedded in
+andesite, diorite, granite, tuff, cinnabar and sulfur (all 8 overworld ores **+ quartz**),
+plus gold & quartz embedded in basalt and blackstone — **58 ore blocks** total.
 
-> This repository is a **polished, bug-fixed build (1.0.1)** of the mod. It is **not** the
+> This repository is a **polished, bug-fixed + extended build** of the mod. It is **not** the
 > original — see [Credits](#credits) for the original creators ([W] Ore Variants by
 > ReaperCreations).
 
-## What's in 1.0.1
+## What's new
 
-Two bugs from the original 1.0.0 release are fixed (pure resource changes, no code edits):
+**1.1.0** — features:
+1. **Ores generate embedded in real host-rock formations** via a custom `embedded_ore`
+   worldgen feature (carves a host-rock pocket out of base stone with the ore in its core),
+   instead of scattering single blocks through plain stone.
+2. **Quartz ore in the overworld** — 6 new blocks (`<host>_quartz_ore`), toggled by
+   `config/ore-varients.json` → `overworldQuartz` (default `true`).
+3. **Vanilla-like depth & rarity per ore** (diamond deep & rare, coal shallow & common, …).
 
-1. **Ores break & drop like vanilla ores** — added the `mineable/pickaxe`,
-   `needs_stone_tool` and `needs_iron_tool` block tags that the original was missing, so the
-   correct pickaxe tier mines them at the right speed and they actually drop their loot.
+**1.0.1** — bug fixes:
+1. **Ores break & drop like vanilla ores** — added the missing `mineable/pickaxe`,
+   `needs_stone_tool` and `needs_iron_tool` block tags.
 2. **Item textures fixed in inventory and in hand** — added the 1.21.4+ item-model
-   definitions (`assets/ore-varients/items/*.json`) that the original lacked, which had made
-   every block item render as the missing-model placeholder.
+   definitions (`assets/ore-varients/items/*.json`) the original lacked.
 
 Full details in [CHANGELOG.md](CHANGELOG.md).
 
 ## Build
 
+See **[BUILD.md](BUILD.md)** — 26.2 is an unobfuscated snapshot, so the Loom setup is
+non-standard (identity mappings + local fabric-api modules). In short:
+
 ```bash
-./gradlew build
-# -> build/libs/ore-varients-1.0.1-26.2.jar
+JAVA_HOME=/path/to/jdk-25 ./gradlew build
+# -> build/libs/ore-varients-1.1.0-26.2.jar
 ```
 
-Build settings (`gradle.properties`, `settings.gradle`) were reverse-engineered from the
-original jar's `META-INF/MANIFEST.MF`: Fabric Loom 1.17.11, Gradle 9.5.1, Loader 0.19.3,
-Minecraft 26.2, official Mojang mappings, split `main`/`client` source sets. `fabric-api` is
-pinned to `0.153.0+26.2`.
+Build settings were reverse-engineered from the original jar's `META-INF/MANIFEST.MF`:
+Fabric Loom 1.17.11, Gradle 9.5.1, Loader 0.19.3, Minecraft 26.2, split `main`/`client`
+source sets, `fabric-api` 0.153.0+26.2.
 
 ## Install
 

@@ -8,6 +8,7 @@
     "ore-varients:andesite_gold_ore",
     "ore-varients:andesite_iron_ore",
     "ore-varients:andesite_lapis_ore",
+    "ore-varients:andesite_quartz_ore",
     "ore-varients:andesite_redstone_ore",
     "ore-varients:basalt_gold_ore",
     "ore-varients:basalt_quartz_ore",
@@ -20,6 +21,7 @@
     "ore-varients:cinnabar_gold_ore",
     "ore-varients:cinnabar_iron_ore",
     "ore-varients:cinnabar_lapis_ore",
+    "ore-varients:cinnabar_quartz_ore",
     "ore-varients:cinnabar_redstone_ore",
     "ore-varients:diorite_coal_ore",
     "ore-varients:diorite_copper_ore",
@@ -28,6 +30,7 @@
     "ore-varients:diorite_gold_ore",
     "ore-varients:diorite_iron_ore",
     "ore-varients:diorite_lapis_ore",
+    "ore-varients:diorite_quartz_ore",
     "ore-varients:diorite_redstone_ore",
     "ore-varients:granite_coal_ore",
     "ore-varients:granite_copper_ore",
@@ -36,6 +39,7 @@
     "ore-varients:granite_gold_ore",
     "ore-varients:granite_iron_ore",
     "ore-varients:granite_lapis_ore",
+    "ore-varients:granite_quartz_ore",
     "ore-varients:granite_redstone_ore",
     "ore-varients:sulfur_coal_ore",
     "ore-varients:sulfur_copper_ore",
@@ -44,6 +48,7 @@
     "ore-varients:sulfur_gold_ore",
     "ore-varients:sulfur_iron_ore",
     "ore-varients:sulfur_lapis_ore",
+    "ore-varients:sulfur_quartz_ore",
     "ore-varients:sulfur_redstone_ore",
     "ore-varients:tuff_coal_ore",
     "ore-varients:tuff_copper_ore",
@@ -52,6 +57,7 @@
     "ore-varients:tuff_gold_ore",
     "ore-varients:tuff_iron_ore",
     "ore-varients:tuff_lapis_ore",
+    "ore-varients:tuff_quartz_ore",
     "ore-varients:tuff_redstone_ore"
   ]
 }

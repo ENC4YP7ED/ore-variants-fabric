@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ore-varients:block/cinnabar_quartz_ore"
+  }
+}

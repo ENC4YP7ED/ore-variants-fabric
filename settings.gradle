@@ -14,4 +14,15 @@ plugins {
     id 'fabric-loom' version '1.17.11'
 }
 
+// Repositories live here (not in build.gradle) so loom's injected `minecraftMaven`
+// repository — added to settings dependencyResolutionManagement — is not ignored.
+dependencyResolutionManagement {
+    repositories {
+        maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+        maven { name = 'Mojang'; url = 'https://libraries.minecraft.net/' }
+        maven { name = 'LocalMappings'; url = "${rootDir}/localmaven" }
+        mavenCentral()
+    }
+}
+
 rootProject.name = 'ore-varients'

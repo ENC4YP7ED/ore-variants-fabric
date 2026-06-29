@@ -1,18 +1,13 @@
 {
-  "type": "minecraft:ore",
+  "type": "ore-varients:embedded_ore",
   "config": {
-    "discard_chance_on_air_exposure": 0.0,
-    "size": 14,
-    "targets": [
-      {
-        "target": {
-          "predicate_type": "minecraft:block_match",
-          "block": "minecraft:sulfur"
-        },
-        "state": {
-          "Name": "ore-varients:sulfur_coal_ore"
-        }
-      }
-    ]
+    "host": {
+      "Name": "minecraft:sulfur"
+    },
+    "ore": {
+      "Name": "ore-varients:sulfur_coal_ore"
+    },
+    "radius": 3,
+    "ore_chance": 0.7
   }
 }

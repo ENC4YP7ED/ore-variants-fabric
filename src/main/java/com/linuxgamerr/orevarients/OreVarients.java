@@ -1,5 +1,8 @@
 package com.linuxgamerr.orevarients;
 
+import com.linuxgamerr.orevarients.config.OreVarientsConfig;
+import com.linuxgamerr.orevarients.worldgen.EmbeddedOreConfiguration;
+import com.linuxgamerr.orevarients.worldgen.EmbeddedOreFeature;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Predicate;
@@ -39,15 +42,22 @@ public class OreVarients implements ModInitializer {
    private static final String[] NETHER_ORES = new String[]{"gold", "quartz"};
    private static final List<Item> TAB_ITEMS = new ArrayList<>();
 
+   /** Custom feature that embeds an ore core inside a real host-rock pocket. */
+   public static final EmbeddedOreFeature EMBEDDED_ORE = new EmbeddedOreFeature(EmbeddedOreConfiguration.CODEC);
+
    public static Identifier id(String path) {
       return Identifier.fromNamespaceAndPath("ore-varients", path);
    }
 
    public void onInitialize() {
+      Registry.register(BuiltInRegistries.FEATURE, id("embedded_ore"), EMBEDDED_ORE);
+
       for (String base : STONE_BASES) {
          for (String ore : STONE_ORES) {
             registerOre(base + "_" + ore + "_ore", xpFor(ore));
          }
+         // Overworld quartz variant: blocks always exist; worldgen is config-gated below.
+         registerOre(base + "_quartz_ore", xpFor("quartz"));
       }
 
       for (String base : NETHER_BASES) {
@@ -67,9 +77,13 @@ public class OreVarients implements ModInitializer {
    }
 
    private static void addWorldgen() {
+      boolean overworldQuartz = OreVarientsConfig.get().overworldQuartz;
       for (String base : STONE_BASES) {
          for (String ore : STONE_ORES) {
             injectOre(base + "_" + ore + "_ore", selectorFor(base));
+         }
+         if (overworldQuartz) {
+            injectOre(base + "_quartz_ore", selectorFor(base));
          }
       }
 

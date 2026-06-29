@@ -1,18 +1,13 @@
 {
-  "type": "minecraft:ore",
+  "type": "ore-varients:embedded_ore",
   "config": {
-    "discard_chance_on_air_exposure": 0.0,
-    "size": 10,
-    "targets": [
-      {
-        "target": {
-          "predicate_type": "minecraft:block_match",
-          "block": "minecraft:tuff"
-        },
-        "state": {
-          "Name": "ore-varients:tuff_copper_ore"
-        }
-      }
-    ]
+    "host": {
+      "Name": "minecraft:tuff"
+    },
+    "ore": {
+      "Name": "ore-varients:tuff_copper_ore"
+    },
+    "radius": 3,
+    "ore_chance": 0.6
   }
 }
