@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ore-varients:block/blackstone_top_quartz_ore",
+    "side": "ore-varients:block/blackstone_quartz_ore"
+  }
+}

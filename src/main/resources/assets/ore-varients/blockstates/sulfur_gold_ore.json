@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ore-varients:block/sulfur_gold_ore"
+    }
+  }
+}

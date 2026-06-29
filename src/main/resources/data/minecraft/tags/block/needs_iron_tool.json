@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "ore-varients:andesite_diamond_ore",
+    "ore-varients:andesite_emerald_ore",
+    "ore-varients:andesite_gold_ore",
+    "ore-varients:andesite_redstone_ore",
+    "ore-varients:cinnabar_diamond_ore",
+    "ore-varients:cinnabar_emerald_ore",
+    "ore-varients:cinnabar_gold_ore",
+    "ore-varients:cinnabar_redstone_ore",
+    "ore-varients:diorite_diamond_ore",
+    "ore-varients:diorite_emerald_ore",
+    "ore-varients:diorite_gold_ore",
+    "ore-varients:diorite_redstone_ore",
+    "ore-varients:granite_diamond_ore",
+    "ore-varients:granite_emerald_ore",
+    "ore-varients:granite_gold_ore",
+    "ore-varients:granite_redstone_ore",
+    "ore-varients:sulfur_diamond_ore",
+    "ore-varients:sulfur_emerald_ore",
+    "ore-varients:sulfur_gold_ore",
+    "ore-varients:sulfur_redstone_ore",
+    "ore-varients:tuff_diamond_ore",
+    "ore-varients:tuff_emerald_ore",
+    "ore-varients:tuff_gold_ore",
+    "ore-varients:tuff_redstone_ore"
+  ]
+}

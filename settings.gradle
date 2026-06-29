@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+// Fabric-Loom-Version: 1.17.11 (from the original jar manifest)
+plugins {
+    id 'fabric-loom' version '1.17.11'
+}
+
+rootProject.name = 'ore-varients'

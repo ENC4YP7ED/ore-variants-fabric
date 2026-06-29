@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ore-varients:block/diorite_gold_ore"
+    }
+  }
+}

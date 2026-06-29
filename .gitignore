@@ -1,0 +1,23 @@
+# Gradle / Loom
+.gradle/
+build/
+out/
+run/
+remappedSrc/
+.loom-cache/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+eclipse/
+
+# OS
+.DS_Store
+Thumbs.db

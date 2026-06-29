@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "ore-varients:andesite_copper_ore",
+    "ore-varients:andesite_iron_ore",
+    "ore-varients:andesite_lapis_ore",
+    "ore-varients:cinnabar_copper_ore",
+    "ore-varients:cinnabar_iron_ore",
+    "ore-varients:cinnabar_lapis_ore",
+    "ore-varients:diorite_copper_ore",
+    "ore-varients:diorite_iron_ore",
+    "ore-varients:diorite_lapis_ore",
+    "ore-varients:granite_copper_ore",
+    "ore-varients:granite_iron_ore",
+    "ore-varients:granite_lapis_ore",
+    "ore-varients:sulfur_copper_ore",
+    "ore-varients:sulfur_iron_ore",
+    "ore-varients:sulfur_lapis_ore",
+    "ore-varients:tuff_copper_ore",
+    "ore-varients:tuff_iron_ore",
+    "ore-varients:tuff_lapis_ore"
+  ]
+}

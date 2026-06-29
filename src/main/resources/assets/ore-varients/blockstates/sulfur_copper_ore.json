@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ore-varients:block/sulfur_copper_ore"
+    }
+  }
+}

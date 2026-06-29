@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "ore-varients",
+	"version": "${version}",
+	"name": "Ore Varients",
+	"description": "Adds ore variants embedded in many host rocks — andesite, diorite, granite, tuff, cinnabar, sulfur (all 8 ores), plus basalt and blackstone gold/quartz ores.",
+	"authors": [
+		"LinuxGamerr"
+	],
+	"license": "All Rights Reserved",
+	"icon": "assets/ore-varients/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.linuxgamerr.orevarients.OreVarients"
+		],
+		"client": [
+			"com.linuxgamerr.orevarients.client.OreVarientsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ore-varients:block/basalt_top_gold_ore",
+    "side": "ore-varients:block/basalt_side_gold_ore"
+  }
+}
