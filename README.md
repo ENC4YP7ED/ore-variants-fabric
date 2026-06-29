@@ -4,8 +4,9 @@ A Fabric mod for Minecraft **26.2** that adds **52 "ore-in-host-rock" blocks**: 
 embedded in andesite, diorite, granite, tuff, cinnabar and sulfur (all 8 overworld ores),
 plus gold & quartz embedded in basalt and blackstone.
 
-> This repository is a **polished, bug-fixed build (1.0.1)** of the mod. See
-> [Attribution](#attribution) below.
+> This repository is a **polished, bug-fixed build (1.0.1)** of the mod. It is **not** the
+> original — see [Credits](#credits) for the original creators ([W] Ore Variants by
+> ReaperCreations).
 
 ## What's in 1.0.1
 
@@ -37,9 +38,19 @@ pinned to `0.153.0+26.2`.
 Drop the built (or released) jar into your `mods/` folder alongside Fabric API.
 Requires: Fabric Loader ≥ 0.19.3, Fabric API, Java ≥ 25, Minecraft 26.2.
 
-## Attribution
+## Credits
 
-- **Original mod & author:** *Ore Varients* by **LinuxGamerr** — License: All Rights Reserved.
-- **This build:** community bug-fix patch (mining tags + item-model definitions). All
-  original assets, textures and code remain the property of the original author. No
-  ownership is claimed over the original work.
+All original assets, textures and code are the work of **ReaperCreations** and remain
+their property. This repository is only a community bug-fix build — no ownership is claimed
+over the original work.
+
+- **Original mod:** [**[W] Ore Variants**](https://modrinth.com/mod/w-ore-variants) on Modrinth
+- **Studio:** [**ReaperCreations**](https://modrinth.com/organization/reapercreations) — *"We make high quality mods for Minecraft."*
+  - **ItzReaperRealm** — Co-Founder • Creative Director
+  - **LinuxGamerr** — Co-Founder • Lead Developer (listed author in `fabric.mod.json`)
+- **License:** All Rights Reserved
+- **This build:** community bug-fix patch only — added the missing mining block tags and
+  the 1.21.4+ item-model definitions. No original code was modified.
+
+If you enjoy the mod, please support the original creators on
+[Modrinth](https://modrinth.com/mod/w-ore-variants).
