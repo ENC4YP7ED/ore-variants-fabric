@@ -26,6 +26,18 @@ JAVA_HOME=/path/to/jdk-25 ./gradlew build
 # -> build/libs/ore-varients-<version>.jar
 ```
 
+### Dev server (`runServer`)
+The dev runtime loads the split modules but has no umbrella `fabric-api` mod id (which the
+mod depends on), so provide a tiny stub for runtime only:
+```bash
+mkdir -p _s && printf '{"schemaVersion":1,"id":"fabric-api","version":"0","name":"fapi stub","environment":"*"}' > _s/fabric.mod.json
+( cd _s && jar cf ../libs/fabric-api-stub.jar fabric.mod.json ) && rm -rf _s
+```
+(The build.gradle already references it via `modLocalRuntime`.) Note `runServer` runs in the
+`official` namespace on this unobfuscated snapshot, which trips fabric-api's remapped class
+tweakers — to actually run the mod, a plain production Fabric server (installer + the real
+fabric-api bundle) is more reliable than the loom dev run.
+
 Notes:
 * Repositories are declared in `settings.gradle` (`dependencyResolutionManagement`) — do **not**
   add a project-level `repositories {}` block, or Gradle will ignore Loom's injected

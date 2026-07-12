@@ -8,7 +8,7 @@ remappedSrc/
 .loom-cache/
 
 # Build helpers that are generated/extracted locally (see BUILD.md)
-libs/fapi-modules/
+libs/
 identity-mappings.jar
 _idmap/
 

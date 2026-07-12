@@ -35,10 +35,14 @@ dependencies {
 
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     // fabric.mod.json: depends fabric-api "*"
-    // Use fabric-api's individual module jars (extracted from the bundle shipped in the
-    // 26.2 instance) as local files, so loom does not resolve/remap fabric-api's
-    // -sources.jar — that Mercury source-remap step fails on this unobfuscated snapshot.
+    // fabric-api module jars (extracted from the bundle) as local files, so loom does not
+    // resolve/remap fabric-api's -sources.jar (Mercury fails on this unobfuscated snapshot).
+    // modImplementation so their access wideners (e.g. CreativeModeTab.Output) apply at compile.
     modImplementation fileTree(dir: "libs/fapi-modules", include: "*.jar")
+    // The modules load individually but there is no umbrella `fabric-api` mod id, which this
+    // mod depends on. Provide a tiny stub for the DEV runtime only. In prod the user's mods/
+    // has the real fabric-api bundle, so this is never shipped.
+    modLocalRuntime files("libs/fabric-api-stub.jar")
 }
 
 processResources {

@@ -4,6 +4,21 @@ All notable changes to this project are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/), suffixed with the
 target Minecraft version (`-26.2`).
 
+## [1.1.1-26.2] — 2026-07-12
+
+### Fixed
+- **Ores dropped themselves instead of their resource.** The loot tables used the pre-1.21
+  `match_tool` predicate shape (`predicate.enchantments`); under 26.2's lenient parsing that
+  silk-touch condition matched *any* tool, so the "silk touch → drop block" branch always won
+  and every ore dropped as its ore block. Rewrote all 58 loot tables to the exact vanilla 26.2
+  format (`predicate.predicates.minecraft:enchantments`). Verified on a real server: iron ore
+  → raw iron, coal ore → coal, quartz ore → quartz, and Silk Touch still drops the block.
+
+### Changed
+- **Ores now spawn at their exact vanilla heights.** Each ore uses its real vanilla 26.2
+  distribution (diamond trapezoid `above_bottom -80..80`, coal `0..192`, iron `-24..56`, gold
+  `-64..32`, redstone deep, lapis `-32..32`, etc.), replacing the earlier approximate bands.
+
 ## [1.1.0-26.2] — 2026-06-29
 
 ### Added
